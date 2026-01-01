@@ -1,6 +1,5 @@
 
-![6](https://github.com/user-attachments/assets/a537a29b-8dc0-425b-ab16-1752e8f01488)
-
+<img width="530" alt="image" src="https://github.com/user-attachments/assets/b2a5fce3-86fa-4e3a-8d53-93e40a546b6d" />
 
 # Bubble Cam Check
 This software is part of a QA suite for analyzing thermoformed plastic for deformities. The primary source of these deformities are pockets of moisture which expand to steam bubbles when the plastic is heated, and then set as relatively laege bubbles in the cooled plastic once it is no longer malleable.
